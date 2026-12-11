@@ -79,13 +79,6 @@ I design and ship backend systems where **latency and concurrency matter**: live
 - 🌍 Open to Laravel / backend roles in **Saudi Arabia and the UAE**, and **remote** roles with international teams
 - 🤖 Exploring AI-assisted development workflows for Laravel projects
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=devDeveloperMohsin&show_icons=true&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devDeveloperMohsin&layout=compact&hide_border=true" />
-</p>
-
 ***
 
 <p align="center"><i>Always happy to talk about real-time systems, Swoole, Laravel architecture or open source.</i></p>
